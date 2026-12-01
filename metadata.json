@@ -1,0 +1,6 @@
+{
+  "name": "EduPlatform",
+  "description": "Sistem Manajemen Pembelajaran (LMS) modern dengan Panel Admin dan Portal Belajar Siswa dalam Bahasa Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
